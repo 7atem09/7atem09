@@ -112,15 +112,9 @@ Currently building cloud-native pipelines with **Docker, Terraform/AWS, CI/CD, a
 
 ### My GitHub
 
-<img height="155" src="https://github-readme-stats.vercel.app/api?username=7atem09&show_icons=true&hide_rank=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9&icon_color=38bdf8&border_color=1e3a5f" />
-<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=7atem09&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9&border_color=1e3a5f" />
-
-<br/>
-
-<img height="155" src="https://streak-stats.demolab.com?user=7atem09&background=0d1117&border=1e3a5f&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" />
+<img height="165" src="https://streak-stats.demolab.com?user=7atem09&background=0d1117&border=1e3a5f&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" />
 
 </div>
-
 <!-- BOTTOM WAVE FOOTER -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:1e3a5f,100:0f172a&height=100&section=footer" width="100%" />
