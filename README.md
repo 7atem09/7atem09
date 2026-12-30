@@ -1,6 +1,6 @@
 <!-- TOP WAVE BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:2563eb&height=175&section=header&text=Hatem%20Anes&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20Analytics%20%7C%20Linux%20%26%20DevOps%20%7C%20UI%2FUX%20Design&descAlignY=62&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:2563eb&height=175&section=header&text=Hatem%20Anes&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20Analytics%20%C2%B7%20Linux%20DevOps%20%C2%B7%20UI-UX%20Design&descAlignY=62&descSize=16" width="100%" />
 </p>
 
 <!-- INTRO -->
@@ -70,7 +70,7 @@ Currently building cloud-native pipelines with **Docker, Terraform/AWS, CI/CD, a
 **UI/UX & Product Design**
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![UI/UX Prototyping](https://img.shields.io/badge/UI%2FUX_Prototyping-6366F1?style=for-the-badge&logo=figma&logoColor=white)
+![UI-UX Prototyping](https://img.shields.io/badge/UI--UX_Prototyping-6366F1?style=for-the-badge&logo=figma&logoColor=white)
 
 </div>
 
@@ -96,8 +96,12 @@ Currently building cloud-native pipelines with **Docker, Terraform/AWS, CI/CD, a
 
 ### Say Hi
 
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hatemanes76@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anes-hatem-95753839a/)
+<a href="mailto:hatemanes76@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://www.linkedin.com/in/anes-hatem-95753839a/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" />
+</a>
 
 </div>
 
