@@ -79,13 +79,15 @@ Currently building cloud-native pipelines with **Docker, Terraform/AWS, CI/CD, a
 <!-- FEATURED WORK -->
 <div align="center">
 
+<!-- FEATURED WORK -->
+<div align="center">
+
 ### Featured Work
 
 | Project | Domain | Summary |
 | :--- | :--- | :--- |
 | [**laliga-player-analytics-pipeline**](https://github.com/7atem09/laliga-player-analytics-pipeline) | Data Analysis + Linux DevOps | Multi-season La Liga scouting & statistical testing (`Mann-Whitney U`) automated via `3770` Linux permissions, Bash symlinks & `systemd` timers. |
-| **AI Agent Desktop Prototype** *(uploading soon)* | UI/UX + AI | End-to-end desktop prototype designed around an interactive agent workflow. |
-| **Ideathon Technical Case Study** *(uploading soon)* | Product + Architecture | Team project with 3 collaborators covering Business Model Canvas, system architecture, and UX flow. |
+| [**taggo-ignite-ideathon**](https://github.com/7atem09/taggo-ignite-ideathon) | Product UI/UX + AI + Architecture | AI-powered desktop retail app for Algerian grocery stores built in 2.5 days at IGNITE 3 (NIT) — includes the clickable [Figma Prototype](https://www.figma.com/proto/RusZTk61BzXKjSOheWg84N/SuperMarket-Desktop-App?node-id=105-1524&p=f&t=b2Yt4N3MFdbkRmPe-1&scaling=min-zoom&content-scaling=fixed&page-id=104%3A1523&starting-point-node-id=140%3A3448), BMC & 9-page Technical File. |
 
 </div>
 
