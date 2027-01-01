@@ -10,7 +10,7 @@ Hi, I'm **Hatem Anes** — a third-year Computer Science student (**L3**) at the
 
 I focus on **Data Analysis & Cleaning**, **Linux & DevOps Automation**, and **Product UI/UX Design** — turning messy real-world datasets into automated pipelines and clean user-centered interfaces.
 
-Currently building cloud-native pipelines with **Docker, Terraform/AWS, CI/CD, and Kubernetes**.
+Currently expanding into containerized data pipelines and cloud automation **Docker, GitHub Actions, and AWS**.
 
 </div>
 
@@ -39,8 +39,6 @@ Currently building cloud-native pipelines with **Docker, Terraform/AWS, CI/CD, a
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 <!-- Ready for upcoming AI/Agent projects:
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
